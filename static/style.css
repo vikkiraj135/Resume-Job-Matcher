@@ -1,0 +1,37 @@
+body {
+    background-color: #8eb5dc;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+}
+
+.progress {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.badge {
+    padding: 8px 12px;
+    border-radius: 20px;
+}
+
+h1 {
+    color: #2c3e50;
+    font-weight: 700;
+}
+
+.btn-primary {
+    background-color: #3498db;
+    border-color: #3498db;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+    border-color: #2980b9;
+}
